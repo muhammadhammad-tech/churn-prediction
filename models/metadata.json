@@ -1,0 +1,63 @@
+{
+  "model": "LogisticRegression",
+  "trained_at": "2026-12-10T22:21:14+00:00",
+  "training_rows": 243787,
+  "data_sha256": "88205bacd26d07e3ad88fba37232c55a775dbd6678834db6c8aa788d6ccf46ee",
+  "features": {
+    "categorical": [
+      "SubscriptionType",
+      "PaymentMethod",
+      "ContentType",
+      "GenrePreference",
+      "Gender",
+      "ParentalControl",
+      "SubtitlesEnabled"
+    ],
+    "numerical": [
+      "AccountAge",
+      "MonthlyCharges",
+      "ViewingHoursPerWeek",
+      "AverageViewingDuration",
+      "ContentDownloadsPerMonth",
+      "UserRating",
+      "SupportTicketsPerMonth",
+      "WatchlistSize"
+    ]
+  },
+  "cv_roc_auc_mean": 0.7490102927078779,
+  "cv_roc_auc_std": 0.0031618792824165518,
+  "holdout": {
+    "roc_auc": 0.7546014615711113,
+    "brier": 0.12869972490668974,
+    "brier_baseline": 0.14839337096056804,
+    "churn_rate": 0.18124205258624226,
+    "targeting": [
+      {
+        "top_fraction": 0.1,
+        "churners_captured": 0.26886952585719137,
+        "precision": 0.48728465955701394,
+        "lift": 2.688584975747526
+      },
+      {
+        "top_fraction": 0.2,
+        "churners_captured": 0.45637659839311984,
+        "precision": 0.41355619360131257,
+        "lift": 2.281789395452393
+      },
+      {
+        "top_fraction": 0.3,
+        "churners_captured": 0.5942061785673871,
+        "precision": 0.35899364189512545,
+        "lift": 1.9807414271271389
+      }
+    ]
+  },
+  "risk_thresholds": {
+    "high": 0.38173029078668774,
+    "medium": 0.22247791239344517
+  },
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5"
+  }
+}

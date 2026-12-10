@@ -1,0 +1,18 @@
+{
+  "CustomerID": "CB6SXPNVZA",
+  "AccountAge": 20,
+  "MonthlyCharges": 11.06,
+  "ViewingHoursPerWeek": 36.8,
+  "AverageViewingDuration": 63.5,
+  "ContentDownloadsPerMonth": 10,
+  "UserRating": 2.2,
+  "SupportTicketsPerMonth": 4,
+  "WatchlistSize": 3,
+  "SubscriptionType": "Premium",
+  "PaymentMethod": "Mailed check",
+  "ContentType": "Both",
+  "GenrePreference": "Sci-Fi",
+  "Gender": "Male",
+  "ParentalControl": "No",
+  "SubtitlesEnabled": "No"
+}

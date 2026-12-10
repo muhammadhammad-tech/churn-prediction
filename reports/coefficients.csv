@@ -1,0 +1,23 @@
+feature,coefficient
+AccountAge,-0.5918
+AverageViewingDuration,-0.4387
+ContentDownloadsPerMonth,-0.3875
+ViewingHoursPerWeek,-0.3822
+MonthlyCharges,0.2976
+SubscriptionType_Premium,-0.2709
+SupportTicketsPerMonth,0.25
+GenrePreference_Comedy,0.2035
+GenrePreference_Sci-Fi,0.1968
+PaymentMethod_Credit card,-0.1304
+PaymentMethod_Electronic check,0.1082
+GenrePreference_Drama,0.1058
+SubscriptionType_Standard,-0.1013
+ContentType_Movies,-0.0891
+PaymentMethod_Mailed check,0.0882
+ContentType_TV Shows,-0.0836
+GenrePreference_Fantasy,0.0791
+UserRating,0.0637
+SubtitlesEnabled_Yes,-0.0633
+WatchlistSize,0.063
+Gender_Male,0.0407
+ParentalControl_Yes,-0.0344

@@ -1,0 +1,11 @@
+data/
+reports/
+tests/
+docs/
+notebooks/
+.git/
+.github/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.md

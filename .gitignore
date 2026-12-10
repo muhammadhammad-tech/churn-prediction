@@ -1,0 +1,10 @@
+# Raw data is not committed (licence + size). See data/README.md.
+data/*.csv
+reports/predictions.csv
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+.ipynb_checkpoints/
